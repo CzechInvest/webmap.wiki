@@ -23,4 +23,5 @@
 ``` 
 
 ```<Category />``` Komponenta vykreslujici ikonku, po rozkliknuti popover s vrstvami
+
 ```<VectorLayer />``` Komponenta bude vykreslovat jednotlive checkboxy a zaroven logiku kolem ol (ol.layer.Vector, ol.source.Vector)
