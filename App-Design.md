@@ -2,7 +2,7 @@
 <div.cimap-app> 
   <Map> 
     <View> 
-      <TileLayer /> 
+      <BaseLayer /> 
       <Categories> 
         <Category> 
           <VectorLayer /> 
