@@ -36,7 +36,7 @@ Set the center of the current map view.
 | --- | --- | --- | --- |
 | x | <code>number</code> |  | The x coorinate (longitude) of the view. |
 | y | <code>number</code> |  | The y coorinate (latitude) of the view. |
-| projCode | <code>string</code> | <code>&quot;EPSG:4326&quot;</code> | Optional. The output projection code. Default EPSG:4326. |
+| projCode | <code>string</code> | <code>&quot;EPSG:4326&quot;</code> | Optional. The projection code of coordinates. |
 
 <a name="getCenter"></a>
 
@@ -79,9 +79,9 @@ Set style of baselayer.
 **Kind**: global function  
 **Api**:   
 
-| Param | Type | Description |
-| --- | --- | --- |
-| style | <code>string</code> | The designed style of base layer. |
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| style | <code>string</code> | <code>&quot;dark-v9&quot;</code> | Possible values 'bright-v9', 'dark-v9', 'bright-v9', 'light-v9', 'streets-v9', 'satellite-v9' |
 
 <a name="setBaselayerVisibility"></a>
 
