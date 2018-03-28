@@ -24,3 +24,13 @@ Aplikace bude postavena modulove. Výchozí stav bude moci byt prepsan konfigura
 Aplikace nebude testovana unit testy.
 
 Integrační testy zvážíme.
+
+## Lokalizace 
+
+Lokalizační soubory jsou rozděleny do 4 částí, které lze naleznout v ```src/components/lang/messages/```:
+* aplikační část
+** ```app.js``` (tlačítka)
+* datová část
+**```attributtes.js```
+** ```categories.js```
+** ```layers.js```
