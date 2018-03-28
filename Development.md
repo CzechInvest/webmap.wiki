@@ -44,4 +44,4 @@ Dokument obsahuje také záložky, které jsou v poměru 1:1 k lokalizačním so
 
 ### Update lokalizace
 
-Pro úpravě nebo přidání položky s překlady do jednotlivých jazyků, kliknout na tlačítko ```Export JSON > Get Translations``` v horní nástrojové menu liště programu spreadsheet. Po otevření popup okna zkopirovat jeho obsah do příslušného souboru dle záložek.
+Pro úpravě nebo přidání položky s překlady do jednotlivých jazyků, kliknout na tlačítko ```Export JSON > Get Translations``` v horní nástrojové menu liště programu spreadsheet. Po otevření popup okna zkopirovat jeho obsah do příslušného souboru dle záložek. Soubor musí obsahovat JS directivu ```export default```.
