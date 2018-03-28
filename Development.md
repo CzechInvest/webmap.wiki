@@ -27,10 +27,17 @@ Integrační testy zvážíme.
 
 ## Lokalizace 
 
+### Popis
 Lokalizační soubory jsou rozděleny do 4 částí, které lze naleznout v ```src/components/lang/messages/```:
 * aplikační část
-* * ```app.js``` (tlačítka)
+  * ```app.js``` (tlačítka)
 * datová část
-* *```attributtes.js```
-* * ```categories.js```
-* * ```layers.js```
+  * ```attributtes.js```
+  * ```categories.js```
+  * ```layers.js```
+
+Pro jednoduché úpravy 3. osobami, slouží dokument google spreadsheet dostupny na adrese https://docs.google.com/spreadsheets/d/1nI3U6BSaQTB4CnMPIfQ8t1yrf-T006Xn5YL0fgGRS5o/edit?usp=sharing 
+List obsahuje sloupec ```KEY``` a dále sloupce s ISO ALPHA-2 kódy s rozlisenim jazyků. 
+Dokument obsahuje také záložky, které jsou v poměru 1:1 k lokalizačním souborům.
+
+### Update lokalizace
