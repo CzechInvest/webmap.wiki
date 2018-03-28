@@ -37,7 +37,11 @@ Lokalizační soubory jsou rozděleny do 4 částí, které lze naleznout v ```s
   * ```layers.js```
 
 Pro jednoduché úpravy 3. osobami, slouží dokument google spreadsheet dostupny na adrese https://docs.google.com/spreadsheets/d/1nI3U6BSaQTB4CnMPIfQ8t1yrf-T006Xn5YL0fgGRS5o/edit?usp=sharing 
+
 List obsahuje sloupec ```KEY``` a dále sloupce s ISO ALPHA-2 kódy s rozlisenim jazyků. 
+
 Dokument obsahuje také záložky, které jsou v poměru 1:1 k lokalizačním souborům.
 
 ### Update lokalizace
+
+Pro úpravě nebo přidání položky s překlady do jednotlivých jazyků, kliknout na tlačítko ```Export JSON > Get Translations``` v horní nástrojové menu liště programu spreadsheet. Po otevření popup okna zkopirovat jeho obsah do příslušného souboru dle záložek.
