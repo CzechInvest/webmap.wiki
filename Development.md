@@ -29,10 +29,8 @@ Integrační testy zvážíme.
 
 Lokalizační soubory jsou rozděleny do 4 částí, které lze naleznout v ```src/components/lang/messages/```:
 * aplikační část
-
-** ```app.js``` (tlačítka)
+* * ```app.js``` (tlačítka)
 * datová část
-
-**```attributtes.js```
-** ```categories.js```
-** ```layers.js```
+* *```attributtes.js```
+* * ```categories.js```
+* * ```layers.js```
